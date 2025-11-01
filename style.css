@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 20px;
+  margin-top: 40px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  padding: 30px 40px;
+  animation: slideUp 0.8s ease-out;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2em;
+  color: #2b6777;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1em;
+  color: #555;
+}
+
+.requests-section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #2b6777;
+  border-left: 5px solid #52ab98;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #d63031;
+  transform: scale(1.05);
+}
+
+.resolved-card {
+  background: #e8f5e9;
+  border-left: 5px solid #52ab98;
+}
+
+.response-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.response-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  transition: border 0.3s ease;
+}
+
+.response-form input:focus {
+  border-color: #52ab98;
+  outline: none;
+}
+
+.response-form button {
+  background: #52ab98;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.response-form button:hover {
+  background: #2b6777;
+  transform: scale(1.05);
+}
+
+.empty {
+  color: #777;
+  font-style: italic;
+  text-align: center;
+}
+
+.divider {
+  margin: 30px 0;
+  border: none;
+  height: 1px;
+  background: #eee;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn 0.8s forwards ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

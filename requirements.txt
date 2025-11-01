@@ -1,0 +1,6 @@
+flask
+livekit
+livekit-api
+python-dotenv
+openai
+requests
